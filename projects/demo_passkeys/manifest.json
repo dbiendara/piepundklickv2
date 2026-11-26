@@ -1,0 +1,170 @@
+{
+  "slug": "demo_passkeys",
+  "title": "Passkeys einfach erklärt",
+  "subtitle": "Sicher anmelden ohne Passwort-Zettel",
+  "topic": "Passkeys",
+  "language": "de-DE",
+  "voice": "Sulafat",
+  "subtitles": true,
+  "brand_intro": true,
+  "brand_outro": true,
+  "length_mode": "short",
+  "short_portrait_mode": false,
+  "formats": ["landscape", "portrait"],
+  "sound_overrides": {},
+  "sound_variation_mode": "fixed",
+  "thumbnail": {
+    "badge": "EINFACH ERKLÄRT",
+    "title": "PASSKEYS",
+    "subtitle": "Nie wieder Passwort-Chaos!",
+    "scene": "phone_door_analogy"
+  },
+  "youtube": {
+    "title": "Passkeys einfach erklärt – Nie wieder Passwort-Chaos! | Piep & Klick",
+    "description": "In diesem kurzen Erklärvideo von Piep & Klick zeigen wir dir ganz in Ruhe, was Passkeys sind und warum sie viel einfacher und sicherer sind als alte Passwort-Zettel.",
+    "tags": [
+      "Passkeys",
+      "Passkeys einfach erklärt",
+      "Passwort Sicherheit",
+      "Technik einfach verstehen",
+      "Piep und Klick"
+    ],
+    "short_title": "Was ist ein Passkey? Einfach erklärt! #Shorts",
+    "short_description": "Passkeys einfach und in Ruhe erklärt – nie wieder komplizierte Passwörter merken! #Shorts #PiepUndKlick"
+  },
+  "slides": [
+    {
+      "id": "01_alltagsvergleich",
+      "role": "analogy",
+      "badge": "Alltagsvergleich",
+      "headline": "Dein Handy wird zum Haustürschlüssel",
+      "key_point": "Kein langes Tippen, sondern einfach per Fingerabdruck oder Gesicht öffnen.",
+      "narration": "Stell dir vor, du müsstest dir für jede Tür im Haus ein neues, kompliziertes Geheimwort merken. Mit einem Passkey ist das vorbei: Dein eigenes Smartphone wird zu deinem persönlichen, sicheren Haustürschlüssel.",
+      "scene": "phone_door_analogy",
+      "sfx": [
+        { "name": "pop", "at_sec": 0.45, "volume": 0.8 },
+        { "name": "door_open", "at_sec": 4.2, "volume": 0.8 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "02_schluessel_prinzip",
+      "role": "explain",
+      "badge": "So klappt es",
+      "headline": "Einmal kurz bestätigen, schon offen",
+      "key_point": "Der geheime Teil bleibt immer sicher auf deinem eigenen Gerät.",
+      "narration": "Wenn du dich anmeldest, fragt die Internetseite einfach kurz dein Handy. Du bestätigst wie gewohnt mit deinem Fingerabdruck oder deiner Gesichtserkennung, und das Schloss springt sofort auf.",
+      "scene": "key_unlock",
+      "sfx": [
+        { "name": "toggle_click", "at_sec": 1.6, "volume": 0.85 },
+        { "name": "lock_open", "at_sec": 4.8, "volume": 0.9 },
+        { "name": "success", "at_sec": 5.6, "volume": 0.8 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "03_buehne_rigging",
+      "role": "step",
+      "badge": "Sicher vor Tricks",
+      "headline": "Zettel weg, Betrüger haben keine Chance",
+      "key_point": "Passkeys lassen sich nicht erraten und nicht über falsche Links stehlen.",
+      "narration": "Alte Passwort-Zettel landen endlich im Papierkorb. Und selbst wenn ein frecher Trickbetrüger am Laptop versucht, dich auf eine falsche Seite zu locken: Dein Passkey prüft die Adresse ganz genau und lässt niemanden herein.",
+      "scene": "custom_stage",
+      "elements": [
+        {
+          "prop": "trash_bin",
+          "at": 0.4,
+          "dur": 0.7,
+          "from": [210, 390],
+          "scale": 1.0,
+          "z_index": 10,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 1.4
+        },
+        {
+          "prop": "laptop",
+          "at": 1.8,
+          "dur": 0.8,
+          "from": [500, 340],
+          "scale": 1.05,
+          "z_index": 12,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 2.9,
+          "label": "Passkey OK"
+        },
+        {
+          "prop": "padlock",
+          "at": 2.6,
+          "dur": 0.7,
+          "from": [500, 175],
+          "scale": 0.85,
+          "z_index": 16,
+          "rotate_from": 0,
+          "motion": "float",
+          "initial_state": "locked",
+          "state": "unlocked",
+          "action_at": 6.2
+        },
+        {
+          "prop": "raccoon",
+          "at": 3.4,
+          "dur": 0.9,
+          "from": [880, 410],
+          "to": [780, 410],
+          "scale": 0.95,
+          "z_index": 15,
+          "rotate_from": 0,
+          "motion": "sway",
+          "initial_state": "sneaking",
+          "state": "scared",
+          "action_at": 6.4
+        }
+      ],
+      "sfx": [
+        { "name": "trash_drop", "at_sec": 1.5, "volume": 0.85 },
+        { "name": "click", "at_sec": 2.9, "volume": 0.75 },
+        { "name": "shield_bump", "at_sec": 6.2, "volume": 0.9 },
+        { "name": "error", "at_sec": 6.5, "volume": 0.7 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "04_fazit",
+      "role": "summary",
+      "badge": "Kurz gemerkt",
+      "headline": "Einfacher für dich, sicherer im Alltag",
+      "key_point": "Probiere Passkeys beim nächsten Mal einfach in Ruhe aus.",
+      "narration": "Kurz gemerkt: Passkeys ersetzen lästige Passwörter durch deinen gewohnten Entsperrschutz am Handy. Probier es beim nächsten Mal einfach ganz entspannt aus!",
+      "scene": "generic_summary",
+      "elements": [
+        {
+          "prop": "komi",
+          "at": 0.5,
+          "dur": 0.8,
+          "from": [200, 390],
+          "to": [250, 385],
+          "scale": 0.95,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "float",
+          "state": "waving"
+        }
+      ],
+      "sfx": [
+        { "name": "mascot_enter", "at_sec": 0.5, "volume": 0.75 },
+        { "name": "chime_soft", "at_sec": 3.5, "volume": 0.8 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    }
+  ]
+}

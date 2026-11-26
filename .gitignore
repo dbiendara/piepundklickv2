@@ -1,0 +1,11 @@
+node_modules/
+.env
+assets/cache/
+assets/generated_sfx/
+public/sfx/
+public/projects/
+public/active_project.json
+projects/*/build/
+projects/*/output/
+out/
+dist/

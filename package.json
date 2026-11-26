@@ -1,0 +1,29 @@
+{
+  "name": "piepundklick-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Piep & Klick v2 — 60-FPS Papierschnitt-Bilderbuch Erklärvideo-Pipeline auf Remotion (React/TypeScript)",
+  "scripts": {
+    "cli": "tsx src/cli/index.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "typecheck": "tsc --noEmit",
+    "sfx:index": "tsx src/cli/index.ts sfx-index",
+    "sfx:pick": "tsx src/cli/index.ts sfx-pick"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "@remotion/cli": "^4.0.286",
+    "dotenv": "^16.4.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.286",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

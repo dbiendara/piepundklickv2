@@ -1,0 +1,322 @@
+{
+  "slug": "lange-passwoerter-merken",
+  "title": "Lange Passwörter einfach merken",
+  "subtitle": "Mit einem einfachen Satz statt Buchstaben-Salat",
+  "topic": "Sichere Passwort-Sätze",
+  "language": "de-DE",
+  "voice": "Sulafat",
+  "subtitles": true,
+  "brand_intro": true,
+  "brand_outro": true,
+  "length_mode": "short",
+  "short_portrait_mode": false,
+  "formats": ["portrait"],
+  "sound_overrides": {},
+  "sound_variation_mode": "fixed",
+  "thumbnail": {
+    "badge": "PASSWORT-TRICK",
+    "title": "MERKSATZ!",
+    "subtitle": "Lange Passwörter leicht gemerkt",
+    "scene": "custom_stage",
+    "elements": [
+      {
+        "prop": "yellow_house",
+        "at": 0,
+        "dur": 0.5,
+        "from": [500, 300],
+        "scale": 1.25,
+        "z_index": 12,
+        "rotate_from": 0,
+        "motion": "none",
+        "state": "active"
+      },
+      {
+        "prop": "flower_cluster",
+        "at": 0,
+        "dur": 0.5,
+        "from": [250, 405],
+        "scale": 1.05,
+        "z_index": 14,
+        "rotate_from": 0,
+        "motion": "none",
+        "state": "open"
+      },
+      {
+        "prop": "flower_cluster",
+        "at": 0,
+        "dur": 0.5,
+        "from": [750, 405],
+        "scale": 1.05,
+        "z_index": 14,
+        "rotate_from": 0,
+        "motion": "none",
+        "state": "open",
+        "flip_x": true
+      },
+      {
+        "prop": "padlock",
+        "at": 0,
+        "dur": 0.5,
+        "from": [765, 195],
+        "scale": 0.82,
+        "z_index": 16,
+        "rotate_from": 6,
+        "motion": "none",
+        "state": "success"
+      }
+    ]
+  },
+  "youtube": {
+    "title": "Lange Passwörter einfach merken – Der Satz-Trick! | Piep & Klick",
+    "description": "Komplizierte Passwörter voller wilder Zeichen kann sich niemand merken! Mit einem einfachen Bild-Satz – ganz ohne Familiennamen oder Geburtstage – merkst du dir sogar 27 Zeichen in Sekunden (z. B. gelbesHauszwischen13Blumen!).\n\n📺 Unser ausführliches Video dazu, wie du alle Passwörter am besten sicher aufbewahrst:\nhttps://youtu.be/Y3Xfwr57auI?si=KM_PiLrlu_eVamC-\n\n#PiepUndKlick #Passwort #TechnikEinfachErklärt #Sicherheit #Shorts",
+    "tags": [
+      "Passwort merken",
+      "Sicheres Passwort",
+      "Passwort Satz Trick",
+      "Lange Passwörter",
+      "Passwort Tipps Senioren",
+      "Technik einfach erklärt",
+      "Piep und Klick",
+      "Shorts"
+    ],
+    "short_title": "Lange Passwörter einfach merken – Der Satz-Trick! #Shorts",
+    "short_description": "Schluss mit Buchstaben-Salat! Mit einem kleinen Bild-Satz (ohne Familiennamen!) merkst du dir superlange Passwörter ganz leicht – zum Beispiel „gelbesHauszwischen13Blumen!“.\n\n📺 Wie du alle Passwörter am besten sicher aufbewahrst, zeigen wir dir in unserem großen Video:\nhttps://youtu.be/Y3Xfwr57auI?si=KM_PiLrlu_eVamC-\n\n#Shorts #PiepUndKlick #Passwort #TechnikEinfachErklärt"
+  },
+  "slides": [
+    {
+      "id": "01_einstieg",
+      "role": "hook",
+      "badge": "Passwort-Tipp",
+      "headline": "Schluss mit Buchstaben-Salat!",
+      "key_point": "Länge schlägt komplizierte Zeichen – auf Handy, Tablet und PC.",
+      "narration": "Kryptische Passwörter voller wilder Zeichen kann sich niemand merken. Die gute Nachricht: Ein langes Passwort darf auch ganz einfach sein – wenn du einen kleinen Satz baust.",
+      "scene": "password_overload",
+      "sfx": [
+        { "name": "pop", "at_sec": 0.4, "volume": 0.8 },
+        { "name": "question", "at_sec": 3.4, "volume": 0.78 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "02_keine_namen",
+      "role": "warning",
+      "badge": "Wichtig vorab",
+      "headline": "Keine Namen aus der Familie",
+      "key_point": "Keine Enkel, Haustiere oder Geburtstage – Betrüger raten das zuerst.",
+      "narration": "Eine wichtige Regel vorab: Nimm bitte keine Namen von Kindern, Enkeln oder Haustieren – und auch keine Geburtstage. Genau solche Daten raten Betrüger nämlich als Allererstes.",
+      "scene": "custom_stage",
+      "elements": [
+        {
+          "prop": "sticky_note",
+          "at": 0.4,
+          "dur": 0.7,
+          "exit_at": 4.6,
+          "from": [290, 285],
+          "to": [495, 365],
+          "scale": 1.05,
+          "z_index": 14,
+          "rotate_from": -6,
+          "rotate_to": 14,
+          "motion": "pop",
+          "state": "active",
+          "label": "Max1954"
+        },
+        {
+          "prop": "trash_bin",
+          "at": 1.6,
+          "dur": 0.7,
+          "from": [500, 395],
+          "scale": 1.02,
+          "z_index": 12,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 3.5
+        },
+        {
+          "prop": "rocco",
+          "at": 1.0,
+          "dur": 0.9,
+          "from": [850, 390],
+          "to": [750, 390],
+          "scale": 0.92,
+          "z_index": 15,
+          "rotate_from": 0,
+          "motion": "sway",
+          "initial_state": "sneaking",
+          "state": "alert",
+          "action_at": 3.8
+        }
+      ],
+      "sfx": [
+        { "name": "mascot_enter", "at_sec": 1.0, "volume": 0.78 },
+        { "name": "warning", "at_sec": 2.2, "volume": 0.76 },
+        { "name": "trash_drop", "at_sec": 3.8, "volume": 0.85 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "03_satz_bauen",
+      "role": "step",
+      "badge": "Der Satz-Trick",
+      "headline": "Denk dir ein klares Bild aus",
+      "key_point": "Wörter + Zahl + Satzzeichen = ein starkes, langes Passwort.",
+      "narration": "Stell dir stattdessen ein kleines Bild im Kopf vor, das nichts mit dir zu tun hat. Zum Beispiel: ein gelbes Haus zwischen dreizehn Blumen – mit einem Ausrufezeichen am Ende.",
+      "scene": "custom_stage",
+      "elements": [
+        {
+          "prop": "yellow_house",
+          "at": 0.4,
+          "dur": 0.8,
+          "from": [500, 295],
+          "scale": 1.15,
+          "z_index": 12,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "idle",
+          "state": "active",
+          "action_at": 3.4
+        },
+        {
+          "prop": "flower_cluster",
+          "at": 1.8,
+          "dur": 0.7,
+          "from": [240, 405],
+          "scale": 1.0,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "sway",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 2.4
+        },
+        {
+          "prop": "flower_cluster",
+          "at": 2.0,
+          "dur": 0.7,
+          "from": [760, 405],
+          "scale": 1.0,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "sway",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 2.6,
+          "flip_x": true
+        },
+        {
+          "prop": "komi",
+          "at": 0.9,
+          "dur": 0.8,
+          "from": [175, 195],
+          "to": [215, 200],
+          "scale": 0.78,
+          "z_index": 16,
+          "rotate_from": 0,
+          "motion": "float",
+          "state": "speaking"
+        }
+      ],
+      "sfx": [
+        { "name": "pop", "at_sec": 0.4, "volume": 0.8 },
+        { "name": "mascot_enter", "at_sec": 0.9, "volume": 0.72 },
+        { "name": "pop_soft", "at_sec": 1.8, "volume": 0.75 },
+        { "name": "chime_soft", "at_sec": 3.4, "volume": 0.82 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "04_beispiel_passwort",
+      "role": "explain",
+      "badge": "Dein Beispiel",
+      "headline": "gelbesHauszwischen13Blumen!",
+      "key_point": "27 Zeichen, Groß & Klein, Zahl & Sonderzeichen – sofort gemerkt.",
+      "narration": "Zusammengeschrieben wird daraus: gelbesHauszwischen13Blumen! Das hat siebenundzwanzig Zeichen, Groß- und Kleinbuchstaben, eine Zahl und ein Sonderzeichen. Für dich ein leichter Satz – für Computer kaum zu knacken.",
+      "scene": "custom_stage",
+      "elements": [
+        {
+          "prop": "laptop",
+          "at": 0.35,
+          "dur": 0.75,
+          "from": [500, 355],
+          "scale": 1.08,
+          "z_index": 12,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "open",
+          "state": "success",
+          "action_at": 4.2,
+          "label": "27 Zeichen ✓"
+        },
+        {
+          "prop": "shield",
+          "at": 2.2,
+          "dur": 0.7,
+          "from": [230, 290],
+          "scale": 0.95,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "float",
+          "initial_state": "idle",
+          "state": "success",
+          "action_at": 4.0
+        },
+        {
+          "prop": "padlock",
+          "at": 2.7,
+          "dur": 0.7,
+          "from": [770, 290],
+          "scale": 0.92,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "float",
+          "initial_state": "locked",
+          "state": "success",
+          "action_at": 4.4
+        }
+      ],
+      "sfx": [
+        { "name": "typing", "at_sec": 0.8, "volume": 0.7 },
+        { "name": "shield_bump", "at_sec": 2.2, "volume": 0.82 },
+        { "name": "lock_click", "at_sec": 2.7, "volume": 0.82 },
+        { "name": "success", "at_sec": 4.4, "volume": 0.85 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    },
+    {
+      "id": "05_tipp_speichern",
+      "role": "summary",
+      "badge": "Weiter geht’s",
+      "headline": "Passwörter sicher aufbewahren",
+      "key_point": "Unser ausführliches Video zum Speichern findest du in der Beschreibung.",
+      "narration": "Und wie du all deine Passwörter am besten sicher aufbewahrst, zeigen wir dir Schritt für Schritt in unserem großen Video dazu. Den Link findest du direkt in der Beschreibung!",
+      "scene": "generic_summary",
+      "elements": [
+        {
+          "prop": "bank_vault",
+          "at": 0.6,
+          "dur": 0.8,
+          "from": [755, 355],
+          "scale": 0.92,
+          "z_index": 14,
+          "rotate_from": 0,
+          "motion": "pop",
+          "initial_state": "closed",
+          "state": "open",
+          "action_at": 2.8
+        }
+      ],
+      "sfx": [
+        { "name": "vault_click", "at_sec": 2.8, "volume": 0.82 },
+        { "name": "chime_soft", "at_sec": 4.2, "volume": 0.82 }
+      ],
+      "show_card": true,
+      "include_in_short": true
+    }
+  ]
+}
